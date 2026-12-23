@@ -204,6 +204,9 @@
       .acciones .boton{width:100%}
       .whatsapp-fijo{left:18px;text-align:center}
     }
+    #destacados .galeria{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;padding:6px 2px 18px;scrollbar-width:thin}
+    #destacados .trabajo{flex:0 0 calc(50% - 9px);scroll-snap-align:start}
+    .desliza{color:var(--muted);font-size:.95rem;margin-top:4px}
     .encabezado h2{border-bottom:4px solid var(--rosa);display:inline-block;padding-bottom:6px}
     .trabajo figcaption span{color:var(--rosa-fuerte)}
     footer{background:linear-gradient(135deg,var(--fondo),#4a1740)}
@@ -245,7 +248,7 @@
         <div class="encabezado">
           <div>
             <h2>Trabajos destacados</h2>
-            <p>Una muestra de lo que hacemos: props, figuras, mascotas y piezas gamer pintadas a mano.</p>
+            <p>Una muestra de lo que hacemos: props, figuras, mascotas y piezas gamer pintadas a mano.</p><p class="desliza">Desliza de derecha a izquierda para ver más →</p>
           </div>
           <a class="boton boton-secundario" href="#trabajos">Ver los 27 trabajos</a>
         </div>
